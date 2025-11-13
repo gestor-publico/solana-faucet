@@ -1,0 +1,96 @@
+{
+  "summary": {
+    "totalWallets": 10,
+    "successful": 0,
+    "failed": 10,
+    "successRate": "0.00",
+    "startTime": "2025-11-13T22:38:30.864Z",
+    "endTime": "2025-11-13T22:43:39.431Z",
+    "duration": "308.57 segundos"
+  },
+  "results": [
+    {
+      "walletAddress": "7cJroMtfh3nrni9oyiQwsGiu9Awag6rdRn1yAAVtkmoR",
+      "status": "failed",
+      "timestamp": "2025-11-13T22:39:22.208Z",
+      "amount": 1,
+      "error": "Erro ao executar comando: Command failed: C:\\solana-cli-v1.18.18\\solana-release\\bin\\solana.exe airdrop 1 7cJroMtfh3nrni9oyiQwsGiu9Awag6rdRn1yAAVtkmoR --url https://api.devnet.solana.com\nError: RPC request error: cluster version query failed: error sending request for url (https://api.devnet.solana.com/): error trying to connect: tcp connect error: Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu. (os error 10060)\n",
+      "retryCount": 0
+    },
+    {
+      "walletAddress": "Fo28zm3UsxuJgxQbPv3zY2ZbDhC24QcTQ8QA8VAWxHo4",
+      "status": "failed",
+      "timestamp": "2025-11-13T22:39:48.514Z",
+      "amount": 1,
+      "error": "Erro ao executar comando: Command failed: C:\\solana-cli-v1.18.18\\solana-release\\bin\\solana.exe airdrop 1 Fo28zm3UsxuJgxQbPv3zY2ZbDhC24QcTQ8QA8VAWxHo4 --url https://api.devnet.solana.com\nError: RPC request error: cluster version query failed: error sending request for url (https://api.devnet.solana.com/): error trying to connect: tcp connect error: Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu. (os error 10060)\n",
+      "retryCount": 0
+    },
+    {
+      "walletAddress": "7KQPFStzPbxqdegedGvh6pG9Lz1c3bR3ecsnkJcZoKPa",
+      "status": "failed",
+      "timestamp": "2025-11-13T22:40:14.711Z",
+      "amount": 1,
+      "error": "Erro ao executar comando: Command failed: C:\\solana-cli-v1.18.18\\solana-release\\bin\\solana.exe airdrop 1 7KQPFStzPbxqdegedGvh6pG9Lz1c3bR3ecsnkJcZoKPa --url https://api.devnet.solana.com\nError: RPC request error: cluster version query failed: error sending request for url (https://api.devnet.solana.com/): error trying to connect: tcp connect error: Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu. (os error 10060)\n",
+      "retryCount": 0
+    },
+    {
+      "walletAddress": "EPAgKoB9n4SGMpTH3HSJQiCLHLUT9a12PwipzrsSRGHF",
+      "status": "failed",
+      "timestamp": "2025-11-13T22:40:40.940Z",
+      "amount": 1,
+      "error": "Erro ao executar comando: Command failed: C:\\solana-cli-v1.18.18\\solana-release\\bin\\solana.exe airdrop 1 EPAgKoB9n4SGMpTH3HSJQiCLHLUT9a12PwipzrsSRGHF --url https://api.devnet.solana.com\nError: RPC request error: cluster version query failed: error sending request for url (https://api.devnet.solana.com/): error trying to connect: tcp connect error: Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu. (os error 10060)\n",
+      "retryCount": 0
+    },
+    {
+      "walletAddress": "GfY4wH8bG8eK9dyTc3BLYnJtL9BpGjHioGHkDMvydN5G",
+      "status": "failed",
+      "timestamp": "2025-11-13T22:41:07.142Z",
+      "amount": 1,
+      "error": "Erro ao executar comando: Command failed: C:\\solana-cli-v1.18.18\\solana-release\\bin\\solana.exe airdrop 1 GfY4wH8bG8eK9dyTc3BLYnJtL9BpGjHioGHkDMvydN5G --url https://api.devnet.solana.com\nError: RPC request error: cluster version query failed: error sending request for url (https://api.devnet.solana.com/): error trying to connect: tcp connect error: Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu. (os error 10060)\n",
+      "retryCount": 0
+    },
+    {
+      "walletAddress": "B4sArvGEEmXis59ca2LK1gf2rMHC2VwAoXn392mcjaH2",
+      "status": "failed",
+      "timestamp": "2025-11-13T22:41:33.382Z",
+      "amount": 1,
+      "error": "Erro ao executar comando: Command failed: C:\\solana-cli-v1.18.18\\solana-release\\bin\\solana.exe airdrop 1 B4sArvGEEmXis59ca2LK1gf2rMHC2VwAoXn392mcjaH2 --url https://api.devnet.solana.com\nError: RPC request error: cluster version query failed: error sending request for url (https://api.devnet.solana.com/): error trying to connect: tcp connect error: Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu. (os error 10060)\n",
+      "retryCount": 0
+    },
+    {
+      "walletAddress": "FrfTLFYBANzjNVw9MFA2K1DwNeaX5YoYeLxV1XHpAUUn",
+      "status": "failed",
+      "timestamp": "2025-11-13T22:41:59.616Z",
+      "amount": 1,
+      "error": "Erro ao executar comando: Command failed: C:\\solana-cli-v1.18.18\\solana-release\\bin\\solana.exe airdrop 1 FrfTLFYBANzjNVw9MFA2K1DwNeaX5YoYeLxV1XHpAUUn --url https://api.devnet.solana.com\nError: RPC request error: cluster version query failed: error sending request for url (https://api.devnet.solana.com/): error trying to connect: tcp connect error: Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu. (os error 10060)\n",
+      "retryCount": 0
+    },
+    {
+      "walletAddress": "4GzNhoFSBPXjjECgcPKyV2iWE5aXcWctwGQ7Q5enhBPa",
+      "status": "failed",
+      "timestamp": "2025-11-13T22:42:25.811Z",
+      "amount": 1,
+      "error": "Erro ao executar comando: Command failed: C:\\solana-cli-v1.18.18\\solana-release\\bin\\solana.exe airdrop 1 4GzNhoFSBPXjjECgcPKyV2iWE5aXcWctwGQ7Q5enhBPa --url https://api.devnet.solana.com\nError: RPC request error: cluster version query failed: error sending request for url (https://api.devnet.solana.com/): error trying to connect: tcp connect error: Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu. (os error 10060)\n",
+      "retryCount": 0
+    },
+    {
+      "walletAddress": "E1zQXRHX6vWZYPPpLvaNbjxzMZmhQcm2AdAre3F4c6J5",
+      "status": "failed",
+      "timestamp": "2025-11-13T22:42:52.030Z",
+      "amount": 1,
+      "error": "Erro ao executar comando: Command failed: C:\\solana-cli-v1.18.18\\solana-release\\bin\\solana.exe airdrop 1 E1zQXRHX6vWZYPPpLvaNbjxzMZmhQcm2AdAre3F4c6J5 --url https://api.devnet.solana.com\nError: RPC request error: cluster version query failed: error sending request for url (https://api.devnet.solana.com/): error trying to connect: tcp connect error: Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu. (os error 10060)\n",
+      "retryCount": 0
+    },
+    {
+      "walletAddress": "6kL89dhkxvy3zBheJXCyxWxr7t7ugduCGE8ry2ZyYZgq",
+      "status": "failed",
+      "timestamp": "2025-11-13T22:43:18.233Z",
+      "amount": 1,
+      "error": "Erro ao executar comando: Command failed: C:\\solana-cli-v1.18.18\\solana-release\\bin\\solana.exe airdrop 1 6kL89dhkxvy3zBheJXCyxWxr7t7ugduCGE8ry2ZyYZgq --url https://api.devnet.solana.com\nError: RPC request error: cluster version query failed: error sending request for url (https://api.devnet.solana.com/): error trying to connect: tcp connect error: Uma tentativa de conexão falhou porque o componente conectado não respondeu\r\ncorretamente após um período de tempo ou a conexão estabelecida falhou\r\nporque o host conectado não respondeu. (os error 10060)\n",
+      "retryCount": 0
+    }
+  ],
+  "recommendations": [
+    "Verifique as carteiras com falha no Solana Explorer para mais detalhes."
+  ]
+}
